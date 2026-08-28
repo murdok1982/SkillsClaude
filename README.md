@@ -1,19 +1,20 @@
 <div align="center">
 
 # ⚡ SKILLS CLAUDE // CYBERSECURITY VAULT ⚡
-### *The Ultimate Cyberpunk Knowledge Base for Autonomous Agents & Hackers*
+### *The Ultimate Cyberpunk Knowledge Base for Autonomous Agents & Security Researchers*
 
 ![SkillsClaude Cyberpunk Banner](assets/images/banner.jpg)
 
 [![Cyberpunk Aesthetic](https://img.shields.io/badge/Aesthetic-Cyberpunk%20%2F%20Neon-ff007f?style=for-the-badge&logo=cyberdefenders&logoColor=white)](https://github.com/murdok1982/SkillsClaude)
-[![Security Level](https://img.shields.io/badge/Security-Red%20%26%20Blue%20Team-00f0ff?style=for-the-badge&logo=target&logoColor=black)](https://github.com/murdok1982/SkillsClaude)
-[![Claude Skills](https://img.shields.io/badge/Claude-Agentic%20Skills-7928ca?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/murdok1982/SkillsClaude)
+[![Security Level](https://img.shields.io/badge/Security-Red%20%26%20Blue%20%26%20Purple%20Team-00f0ff?style=for-the-badge&logo=target&logoColor=black)](https://github.com/murdok1982/SkillsClaude)
+[![MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK%20%2F%20NIST-ffb800?style=for-the-badge&logo=shield&logoColor=black)](https://attack.mitre.org/)
+[![Claude Skills](https://img.shields.io/badge/Claude-Agentic%20Skills%20(16)-7928ca?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/murdok1982/SkillsClaude)
 [![License: MIT](https://img.shields.io/badge/License-MIT-39ff14?style=for-the-badge)](LICENSE)
 
 <br/>
 
 > 🧠 *"Wake up, Samurai. We have prompts to burn."*  
-> **SkillsClaude** es un arsenal de **11 módulos de conocimiento especializado (Skills)** sobre ciberseguridad ofensiva, análisis forense, ingeniería inversa, redes industriales IT/OT, rootkits de Kernel y metodologías OSINT, diseñados para ser consultados e integrados por **Claude**, **Antigravity** y agentes autónomos de IA.
+> **SkillsClaude** es un arsenal de **16 módulos de conocimiento especializado (Skills)** sobre ciberseguridad ofensiva, defensiva, emulación de adversarios bajo MITRE ATT&CK, ingeniería de detección, análisis forense (DFIR), ciberinteligencia (CTI), ingeniería inversa y redes industriales IT/OT, diseñados para ser indexados y consultados por **Claude**, **Antigravity** y agentes autónomos de IA.
 
 </div>
 
@@ -25,9 +26,14 @@
 - [📱 2. Mobile & Android Exploitation](#-2-mobile--android-exploitation)
 - [🐧 3. Ring 0, Kernel Hooking & Malware Lab](#-3-ring-0-kernel-hooking--malware-lab)
 - [🕵️‍♂️ 4. OSINT, Dark Web & Threat Intelligence](#-4-osint-dark-web--threat-intelligence)
-- [🏭 5. Industrial IT/OT & SCADA Defense](#-5-industrial-itot--scada-defense)
-- [🐉 6. Offensive Pentesting & Kali Arsenal](#-6-offensive-pentesting--kali-arsenal)
-- [📊 Matriz de Habilidades y Descriptores](#-matriz-de-habilidades-y-descriptores)
+- [🎯 5. Adversary Emulation & MITRE ATT&CK](#-5-adversary-emulation--mitre-attck)
+- [🦉 6. Detection Engineering & Threat Hunting](#-6-detection-engineering--threat-hunting)
+- [🔍 7. Digital Forensics & Incident Response (DFIR)](#-7-digital-forensics--incident-response-dfir)
+- [🧪 8. Cyber Ranges & Sandbox Architecture](#-8-cyber-ranges--sandbox-architecture)
+- [🏭 9. Industrial IT/OT & SCADA Defense](#-9-industrial-itot--scada-defense)
+- [🐉 10. Offensive Pentesting & Kali Arsenal](#-10-offensive-pentesting--kali-arsenal)
+- [📊 Matriz Completa de Habilidades (16 Módulos)](#-matriz-completa-de-habilidades-16-módulos)
+- [📐 Plantilla para Nuevos Skills (`SKILL_TEMPLATE.md`)](#-plantilla-para-nuevos-skills)
 - [🚀 Cómo Utilizar estos Skills con Claude / AI Agents](#-cómo-utilizar-estos-skills-con-claude--ai-agents)
 - [⚠️ Manifiesto Ético & Disclaimer](#-manifiesto-ético--disclaimer)
 
@@ -141,9 +147,79 @@
   - **Extraterritorialidad y Desafíos Legales**: Análisis de jurisdicciones, anonimato en la red y dificultades forenses en la cooperación policial internacional.
   - **Casos de Estudio**: El caso Dmitry Sklyarov (DMCA / Advanced eBook Processor), laboratorios antivirus (Kaspersky R&D) y evolución de herramientas ofensivas rusas.
 
+### 🔹 [cyber-threat-intelligence-cti-skill.md](cyber-threat-intelligence-cti-skill.md)
+* **Nombre de la Habilidad**: `cyber-threat-intelligence-cti-skill`
+* **Dominio**: Ciberinteligencia de Amenazas (CTI), Modelado de Amenazas y Estándares STIX/TAXII.
+* **Descripción Detallada**:
+  Metodología analítica para transformar datos dispersos en inteligencia accionable:
+  - **Niveles de Inteligencia**: Inteligencia Táctica (IoCs), Operacional (TTPs) y Estratégica (tendencias geopolíticas y riesgo ejecutivo).
+  - **Modelos de Intrusión**: Comparativa entre la *Cyber Kill Chain* de Lockheed Martin y el *Diamond Model of Intrusion Analysis* (Adversario, Capacidad, Infraestructura, Víctima).
+  - **Estándares STIX 2.1 y TAXII 2.1**: Estructuración de objetos SDO/SRO JSON para intercambio automatizado de inteligencia.
+  - **Plataformas de CTI**: Despliegue e integración de repositorios comunitarios como **MISP** y plataformas de grafo como **OpenCTI**.
+
 ---
 
-## 🏭 5. INDUSTRIAL IT/OT & SCADA DEFENSE
+## 🎯 5. ADVERSARY EMULATION & MITRE ATT&CK
+
+### 🔹 [mitre-attack-adversary-emulation-skill.md](mitre-attack-adversary-emulation-skill.md)
+* **Nombre de la Habilidad**: `mitre-attack-adversary-emulation-skill`
+* **Dominio**: Emulación de Adversarios, Modelado de Amenazas y Framework MITRE ATT&CK.
+* **Descripción Detallada**:
+  Guía formal para mapear y simular el comportamiento de grupos de amenazas avanzadas (APTs) en laboratorios de prueba:
+  - **Taxonomía de Tácticas**: Las 14 tácticas Enterprise (Reconocimiento, Acceso Inicial, Ejecución, Persistencia, Evasión de Defensas, Escalada de Privilegios, etc.).
+  - **Living off the Land (LoLBins & GTFOBins)**: Uso no convencional de binarios nativos de Windows (`certutil`, `wmic`, `mshta`, `rundll32`, `powershell`) y Linux (binarios SUID).
+  - **Frameworks de Automatización**: Ejecución de pruebas atómicas repetibles con **Atomic Red Team**, **MITRE Caldera** y seguimiento en **Vectr**.
+
+---
+
+## 🦉 6. DETECTION ENGINEERING & THREAT HUNTING
+
+![Cyberpunk SOC Threat Hunting](assets/images/threat_hunting.jpg)
+
+### 🔹 [detection-engineering-threat-hunting-skill.md](detection-engineering-threat-hunting-skill.md)
+* **Nombre de la Habilidad**: `detection-engineering-threat-hunting-skill`
+* **Dominio**: Ingeniería de Detección, Reglas Sigma/YARA y Telemetría Defensiva.
+* **Descripción Detallada**:
+  Construcción de defensas analíticas y búsqueda proactiva de anomalías en entornos corporativos:
+  - **La Pirámide del Dolor**: Focalización en la detección de TTPs y comportamientos por encima de hashes e IPs efímeras.
+  - **Telemetría con Microsoft Sysmon y Linux Auditd**: Monitorización de Event IDs críticos (creación de procesos, conexiones de red, inyección en memoria).
+  - **Reglas Sigma Interoperables**: Estandarización de firmas YAML para conversión automática a Splunk, Elastic, Sentinel y QRadar.
+  - **Firmas YARA**: Reglas para detección en disco y memoria RAM mediante cadenas, regex y cabeceras PE/ELF.
+  - **Threat Hunting**: Formulación de hipótesis, análisis de desviaciones de línea base y detección de balizado (*beaconing*) C2 con jitter.
+
+---
+
+## 🔍 7. DIGITAL FORENSICS & INCIDENT RESPONSE (DFIR)
+
+![Cyberpunk Forensics Lab](assets/images/forensics_lab.jpg)
+
+### 🔹 [dfir-digital-forensics-incident-response-skill.md](dfir-digital-forensics-incident-response-skill.md)
+* **Nombre de la Habilidad**: `dfir-digital-forensics-incident-response-skill`
+* **Dominio**: Análisis Forense Digital, Triaje y Respuesta a Incidentes (DFIR).
+* **Descripción Detallada**:
+  Metodologías rigurosas para la investigación y reconstrucción de compromisos de seguridad:
+  - **Estándares NIST SP 800-61 y Cadena de Custodia**: Orden de volatilidad (RFC 3227) y preservación de evidencia con hashes SHA-256.
+  - **Forense de Memoria Volátil (Volatility 3)**: Extracción de volcados de RAM, análisis de árbol de procesos (`pslist`, `pstree`, `psscan`), detección de inyecciones (`malfind`) y sockets de red (`netscan`).
+  - **Artefactos Forenses en Windows**: Análisis de *Prefetch* (`.pf`), *Amcache.hve*, *Shimcache* y la *Master File Table ($MFT)* para detección de ejecución y timestomping.
+  - **Triaje y Super Timelines**: Recolección acelerada con KAPE / Velociraptor y correlación temporal con Plaso/Log2Timeline.
+
+---
+
+## 🧪 8. CYBER RANGES & SANDBOX ARCHITECTURE
+
+### 🔹 [cyber-ranges-sandbox-architecture-skill.md](cyber-ranges-sandbox-architecture-skill.md)
+* **Nombre de la Habilidad**: `cyber-ranges-sandbox-architecture-skill`
+* **Dominio**: Diseño de Ciberrangos, Entornos de Laboratorio Aislados y Sandboxing de Malware.
+* **Descripción Detallada**:
+  Arquitectura de entornos controlados y estériles para la experimentación segura:
+  - **Diseño de Redes Air-Gapped**: Segmentación con switches virtuales Host-Only, VLANs aisladas y gestión de snapshots automáticos.
+  - **Simulación WAN con INetSim & FakeNet-NG**: Emulación completa de servicios DNS, HTTP, HTTPS, SMTP y FTP falsos para contener tráfico malicioso sin alertar al software.
+  - **Sandboxing Automatizado con CAPE / Cuckoo**: Detonación dinámica, monitoreo de llamadas a la API de Windows mediante hooks e informes JSON con telemetría PCAP.
+  - **Evasión de Sandbox y Contramedidas**: Técnicas anti-VM, anti-debugging y mitigación de pausas temporales (*sleep acceleration*).
+
+---
+
+## 🏭 9. INDUSTRIAL IT/OT & SCADA DEFENSE
 
 ![Cyberpunk Industrial SCADA](assets/images/industrial_scada.jpg)
 
@@ -159,7 +235,7 @@
 
 ---
 
-## 🐉 6. OFFENSIVE PENTESTING & KALI ARSENAL
+## 🐉 10. OFFENSIVE PENTESTING & KALI ARSENAL
 
 ![Cyberpunk Kali Arsenal Dragon](assets/images/kali_arsenal.jpg)
 
@@ -177,21 +253,40 @@
 
 ---
 
-## 📊 MATRIZ DE HABILIDADES Y DESCRIPTORES
+## 📊 MATRIZ COMPLETA DE HABILIDADES (16 MÓDULOS)
 
-| # | Archivo de Skill | Área Temática | Tecnologías / Herramientas Clave | Nivel |
+| # | Archivo de Skill | Dominio Temático | Tecnologías / Estándares Clave | Nivel |
 |---|---|---|---|---|
-| 1 | [`tcp-attacks-es-skill.md`](tcp-attacks-es-skill.md) | Redes / Protocolos | TCP/IP, Scapy, Netcat, SYN Cookies, Docker | 🔴 Avanzado |
-| 2 | [`aspectos-avanzados-de-seguridad-en-redes-modulo1-ataques-con-skill.md`](aspectos-avanzados-de-seguridad-en-redes-modulo1-ataques-con-skill.md) | Redes / Infraestructura | DNS, ARP Poisoning, MTU, ICMP, Buffer Overflow | 🔴 Avanzado |
-| 3 | [`ataques-en-dispositivos-android-un-analisis-sistematico-de-v-skill.md`](ataques-en-dispositivos-android-un-analisis-sistematico-de-v-skill.md) | Seguridad Móvil | Android OS, PRISMA, Permissions, Crypto, Hardening | 🟡 Intermedio |
-| 4 | [`1584-ataque-a-celulares-v3-compressed-skill.md`](1584-ataque-a-celulares-v3-compressed-skill.md) | Malware Móvil | Banking Trojans, Pegasus, Spyware, Rooting | 🟡 Intermedio |
-| 5 | [`earriolstfm0620memoria-skill.md`](earriolstfm0620memoria-skill.md) | Linux Kernel / Red Team | `sys_call_table`, LKM Rootkits, Ring 0, SUID | 🟣 Experto |
-| 6 | [`rafaherrerotfm1218memoria-skill.md`](rafaherrerotfm1218memoria-skill.md) | Reversing / Emulación | Unicorn Engine, CPU Registers, Dynamic Analysis | 🟣 Experto |
-| 7 | [`clase-60-windows-laboratoriodemalwarei-skill.md`](clase-60-windows-laboratoriodemalwarei-skill.md) | Malware Lab | C, Batch, Windows Registry, Fork Bombs, Stealth | 🟢 Básico/Medio |
-| 8 | [`ebook-metodologia-osint-para-investigar-en-internet-skill.md`](ebook-metodologia-osint-para-investigar-en-internet-skill.md) | Ciberinteligencia / OSINT | Google Dorks, EXIF, Tor, Sockpuppets, Grabify | 🟡 Intermedio |
-| 9 | [`black-hat-hacking-in-a-foreign-language-a-skill.md`](black-hat-hacking-in-a-foreign-language-a-skill.md) | Threat Intel / Forense | Russian Undergound, Carding, DMCA, Kaspersky Labs | 🟡 Intermedio |
-| 10 | [`tfg-g7718-skill.md`](tfg-g7718-skill.md) | Industrial IT/OT & SCADA | Modbus, Siemens S7, Conpot Honeypot, Purdue | 🔴 Avanzado |
-| 11 | [`kali-linux-skill.md`](kali-linux-skill.md) | Pentesting Ofensivo | Metasploit, Nmap, Aircrack-ng, Yersinia, Hydra | 🔴 Avanzado |
+| 1 | [`mitre-attack-adversary-emulation-skill.md`](mitre-attack-adversary-emulation-skill.md) | Emulación / APTs | MITRE ATT&CK, Atomic Red Team, Caldera, LoLBins | 🔴 Avanzado |
+| 2 | [`detection-engineering-threat-hunting-skill.md`](detection-engineering-threat-hunting-skill.md) | Detección / SOC | Sigma Rules, YARA, Sysmon, Auditd, SIEM | 🔴 Avanzado |
+| 3 | [`dfir-digital-forensics-incident-response-skill.md`](dfir-digital-forensics-incident-response-skill.md) | Forense / DFIR | Volatility 3, Prefetch, Amcache, $MFT, KAPE | 🟣 Experto |
+| 4 | [`cyber-threat-intelligence-cti-skill.md`](cyber-threat-intelligence-cti-skill.md) | CTI / Threat Intel | Diamond Model, STIX 2.1, TAXII, MISP, OpenCTI | 🟡 Intermedio |
+| 5 | [`cyber-ranges-sandbox-architecture-skill.md`](cyber-ranges-sandbox-architecture-skill.md) | Labs / Sandboxing | CAPE Sandbox, INetSim, FakeNet-NG, Airgap | 🔴 Avanzado |
+| 6 | [`tcp-attacks-es-skill.md`](tcp-attacks-es-skill.md) | Redes / Protocolos | TCP/IP, Scapy, Netcat, SYN Cookies, Docker | 🔴 Avanzado |
+| 7 | [`aspectos-avanzados-de-seguridad-en-redes-modulo1-ataques-con-skill.md`](aspectos-avanzados-de-seguridad-en-redes-modulo1-ataques-con-skill.md) | Redes / Infraestructura | DNS Poisoning, ARP Spoofing, MTU, ICMP | 🔴 Avanzado |
+| 8 | [`ataques-en-dispositivos-android-un-analisis-sistematico-de-v-skill.md`](ataques-en-dispositivos-android-un-analisis-sistematico-de-v-skill.md) | Seguridad Móvil | Android OS, PRISMA, Permissions, Hardening | 🟡 Intermedio |
+| 9 | [`1584-ataque-a-celulares-v3-compressed-skill.md`](1584-ataque-a-celulares-v3-compressed-skill.md) | Malware Móvil | Banking Trojans, Pegasus, Spyware, Rooting | 🟡 Intermedio |
+| 10 | [`earriolstfm0620memoria-skill.md`](earriolstfm0620memoria-skill.md) | Linux Kernel / Red Team | `sys_call_table`, LKM Rootkits, Ring 0, SUID | 🟣 Experto |
+| 11 | [`rafaherrerotfm1218memoria-skill.md`](rafaherrerotfm1218memoria-skill.md) | Reversing / Emulación | Unicorn Engine, CPU Registers, Dynamic Analysis | 🟣 Experto |
+| 12 | [`clase-60-windows-laboratoriodemalwarei-skill.md`](clase-60-windows-laboratoriodemalwarei-skill.md) | Malware Lab | C, Batch, Windows Registry, Fork Bombs, Stealth | 🟢 Básico/Medio |
+| 13 | [`ebook-metodologia-osint-para-investigar-en-internet-skill.md`](ebook-metodologia-osint-para-investigar-en-internet-skill.md) | Ciberinteligencia / OSINT | Google Dorks, EXIF, Tor, Sockpuppets, Grabify | 🟡 Intermedio |
+| 14 | [`black-hat-hacking-in-a-foreign-language-a-skill.md`](black-hat-hacking-in-a-foreign-language-a-skill.md) | Threat Intel / Forense | Russian Undergound, Carding, DMCA, Kaspersky | 🟡 Intermedio |
+| 15 | [`tfg-g7718-skill.md`](tfg-g7718-skill.md) | Industrial IT/OT & SCADA | Modbus, Siemens S7, Conpot Honeypot, Purdue | 🔴 Avanzado |
+| 16 | [`kali-linux-skill.md`](kali-linux-skill.md) | Pentesting Ofensivo | Metasploit, Nmap, Aircrack-ng, Yersinia, Hydra | 🔴 Avanzado |
+
+---
+
+## 📐 PLANTILLA PARA NUEVOS SKILLS
+
+Si deseas agregar nuevos módulos de conocimiento al repositorio, puedes guiarte por el archivo [`SKILL_TEMPLATE.md`](SKILL_TEMPLATE.md), el cual contiene la estructura estándar optimizada para agentes de IA:
+
+```yaml
+---
+name: nombre-del-skill
+description: >
+  Descripción corta y palabras clave para indexación por el agente de IA.
+---
+```
 
 ---
 
@@ -203,14 +298,14 @@ Cada archivo de este repositorio está empaquetado bajo el estándar de **Skills
 3. **Tabla de búsqueda por palabra clave** para indexación rápida por parte del modelo.
 4. **Contenido completo bajo demanda** para consultas profundas.
 
-### Integración en Claude Desktop / Claude Code:
+### Integración en Claude Desktop / Claude Code / Antigravity:
 1. Clona este repositorio en tu equipo local:
    ```bash
    git clone https://github.com/murdok1982/SkillsClaude.git
    ```
 2. Agrega la ruta de la carpeta o los archivos individuales a tu configuración de proyectos de Claude o de tu agente de desarrollo.
 3. Puedes solicitarle a Claude que adopte cualquiera de las habilidades simplemente mencionando el nombre del archivo o tema:
-   > *"Claude, consulta `tfg-g7718-skill.md` y asísteme en configurar un honeypot Conpot para emular un PLC Siemens S7 con protocolo Modbus."*
+   > *"Claude, consulta `detection-engineering-threat-hunting-skill.md` y asísteme en escribir una regla Sigma para detectar la ejecución anómala de PowerShell con argumentos de descarga codificados en Base64."*
 
 ---
 
@@ -218,7 +313,7 @@ Cada archivo de este repositorio está empaquetado bajo el estándar de **Skills
 
 > [!CAUTION]
 > **Aviso de Uso Ético y Legal:**  
-> La información contenida en este repositorio tiene fines **estrictamente educativos, académicos, defensivos y de investigación en ciberseguridad**.
+> La información contenida en este repositorio tiene fines **estrictamente educativos, académicos, defensivos y de investigación en ciberseguridad dentro de entornos de laboratorio controlados**.
 > El acceso no autorizado a sistemas informáticos o redes de comunicación es ilegal. Ni los autores de las memorias académicas ni los mantenedores de este repositorio se hacen responsables del uso indebido de los conceptos o herramientas aquí descritos.  
 > **Hack with ethics. Protect the net. 🌐🛡️**
 
